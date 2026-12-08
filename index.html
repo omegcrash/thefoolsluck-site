@@ -156,6 +156,12 @@ footer p { margin-bottom: 0.5em; }
 .pillar h3 { margin: 0.7rem 1rem 0.2rem; font-size: 1.25rem; }
 .pillar p { margin: 0 1rem 0.9rem; color: var(--ink-dim); font-size: 0.95rem; }
 figure video { aspect-ratio: 16 / 9; object-fit: cover; }
+.demo-section { padding: 3rem 0 2.5rem; border-bottom: 2px solid var(--panel-edge); background: radial-gradient(ellipse at top, rgba(226,181,90,0.08), transparent 65%); }
+.demo-frame { position: relative; width: 100%; max-width: 1280px; margin: 1.4rem auto 1rem; aspect-ratio: 1280 / 740; border: 2px solid var(--brass-dim); border-radius: 10px; overflow: hidden; background: #0c1022; box-shadow: 0 16px 48px rgba(0,0,0,0.65); }
+.demo-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+.demo-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.9rem; margin-top: 1.1rem; }
+.button.secondary { background: transparent; color: var(--brass); border: 2px solid var(--brass-dim); }
+.button.secondary:hover, .button.secondary:focus-visible { background: rgba(226,181,90,0.12); border-color: var(--brass); }
 @media (max-width: 600px) { .shots { grid-template-columns: 1fr; } .hero { height: min(70vh, 640px); } }
 </style>
 </head>
@@ -171,12 +177,26 @@ figure video { aspect-ratio: 16 / 9; object-fit: cover; }
     <div class="kicker">Book One · The Journey of the Fool's Luck</div>
     <h1>Dual Realms</h1>
     <p class="hook">An elementally dynamic ensemble JRPG where magic is sung</p>
-    <a class="button" href="#download">Play the Free Demo · Get Beta 0.3.0</a>
-    <div class="platforms">Free Browser &amp; Desktop Demo · Full Beta 0.3.0 for Windows, macOS &amp; Linux on itch.io</div>
+    <a class="button" href="#demo">Play the Free Demo in Your Browser</a>
+    <div class="platforms">Playable right here in Chrome, Edge, Firefox &amp; Safari · Full Beta 0.3.0 for Windows, macOS &amp; Linux on itch.io</div>
   </div>
 </header>
 
 <main>
+
+  <section id="demo" class="demo-section">
+    <div class="wrap" style="text-align:center;">
+      <h2>Play the Free Demo Right Here</h2>
+      <p class="lead">Play all of <strong>Chapter 1: Stormspire Falls</strong>, the <strong>Byvern Balloon Bullet-Hell First Flight</strong>, and <strong>Map 1: The Coast Below Stormspire</strong> (Sylvanheim, Rootharbor, the Three Moons Circus Fleet, 4 fractal-hazard dungeons, and 10 side events) right in your browser—no download needed. Your progress saves automatically and carries straight into the Full Game.</p>
+      <div class="demo-frame">
+        <iframe frameborder="0" src="https://itch.io/embed-upload/21205858?color=0c1022" allowfullscreen="" width="1280" height="740" title="Dual Realms Free Browser Demo"><a href="https://omegcrash.itch.io/dual-realms-journey-of-the-fools-luck">Play Dual Realms: Journey of The Fools Luck on itch.io</a></iframe>
+      </div>
+      <div class="demo-actions">
+        <a class="button" href="https://omegcrash.itch.io/dual-realms-journey-of-the-fools-luck">Get Full Beta 0.3.0 &amp; Desktop Downloads on itch.io</a>
+        <a class="button secondary" href="https://itch.io/embed-upload/21205858?color=0c1022" target="_blank" rel="noopener">Open Browser Demo Full-Tab</a>
+      </div>
+    </div>
+  </section>
 
   <div class="wrap pitch" id="about">
     <h2>What is Dual Realms?</h2>
